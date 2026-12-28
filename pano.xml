@@ -13,15 +13,13 @@
       <min pan="0" tilt="-90" fov="125"/>
       <max pan="360" tilt="90" scaletofit="1" fovfisheye="360" fov="140" fovstereographic="330"/>
     </view>
-    <userdata description="" info="" heading="0" tags="360|Rooftop" source="" comment="" copyright="" longitude="-64.22615469" title="" latitude="-31.40029722" customnodeid="" datetime="" nodeid="node1" author="">
-      <mapcoords x="1.51337" mapid="FloorPlan01" x_floorplan_percent="77.6056" y_floorplan_percent="66.1157" y="-0.65918"/>
+    <userdata description="" info="" heading="0" tags="360|Planta_Rooftop" source="" comment="" copyright="" longitude="-64.22615469" title="" latitude="-31.40029722" customnodeid="" datetime="" nodeid="node1" author="">
+      <mapcoords x="1.59576" mapid="FloorPlan01" x_floorplan_percent="81.831" y_floorplan_percent="67.4931" y="-0.672913"/>
     </userdata>
     <hotspots wordwrap="1" width="180" smoothmovement="0" height="20">
       <label background="1" bordercolor="0x000000" wordwrap="1" textalpha="1" textcolor="0x000000" backgroundalpha="1" backgroundcolor="0xffffff" height="20" enabled="1" border="1" width="180" borderalpha="1" borderradius="1"/>
       <polystyle bordercolor="0x0000ff" handcursor="1" mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1"/>
       <hotspot pan="-255.96" description="" skinid="ht_node" url="{node2}" tilt="6.74" title="" id="Point01" target="0.0/0.0/117.0"/>
-      <hotspot pan="0" description="" skinid="ht_node" url="{node1}" tilt="0" title="" id="Point02" target="$fwd"/>
-      <hotspot pan="0" description="" skinid="ht_node" url="{node1}" tilt="0" title="" id="Point03" target="$fwd"/>
     </hotspots>
     <media/>
     <transition zoomspeed="2" type="crossdissolve" zoomin="0" blendcolor="0x000000" zoomfov="40" softedge="0" enabled="1" zoomafterinfov="140" delay="none" blendtime="1" zoomafteroutfov="40" zoomoutpause="1" zoomout="0"/>
@@ -41,8 +39,8 @@
       <min pan="0" tilt="-90" fov="125"/>
       <max pan="360" tilt="90" scaletofit="1" fovfisheye="360" fov="140" fovstereographic="330"/>
     </view>
-    <userdata description="" info="" heading="0" tags="360|Rooftop" source="" comment="" copyright="" longitude="" title="" latitude="" customnodeid="" datetime="" nodeid="node2" author="">
-      <mapcoords x="0.815735" mapid="FloorPlan01" x_floorplan_percent="41.831" y_floorplan_percent="66.6667" y="-0.664673"/>
+    <userdata description="" info="" heading="0" tags="360|Planta_Rooftop" source="" comment="" copyright="" longitude="" title="" latitude="" customnodeid="" datetime="" nodeid="node2" author="">
+      <mapcoords x="0.862427" mapid="FloorPlan01" x_floorplan_percent="44.2254" y_floorplan_percent="70.2479" y="-0.700378"/>
     </userdata>
     <hotspots wordwrap="1" width="180" smoothmovement="0" height="20">
       <label background="1" bordercolor="0x000000" wordwrap="1" textalpha="1" textcolor="0x000000" backgroundalpha="1" backgroundcolor="0xffffff" height="20" enabled="1" border="1" width="180" borderalpha="1" borderradius="1"/>
@@ -68,8 +66,8 @@
       <min pan="0" tilt="-90" fov="125"/>
       <max pan="360" tilt="90" scaletofit="1" fovfisheye="360" fov="140" fovstereographic="330"/>
     </view>
-    <userdata description="" info="" heading="0" tags="360|Rooftop" source="" comment="" copyright="" longitude="" title="" latitude="" customnodeid="" datetime="" nodeid="node3" author="">
-      <mapcoords x="0.277405" mapid="FloorPlan01" x_floorplan_percent="14.2254" y_floorplan_percent="69.146" y="-0.689392"/>
+    <userdata description="" info="" heading="0" tags="360|Planta_Rooftop" source="" comment="" copyright="" longitude="" title="" latitude="" customnodeid="" datetime="" nodeid="node3" author="">
+      <mapcoords x="0.379028" mapid="FloorPlan01" x_floorplan_percent="19.4366" y_floorplan_percent="69.697" y="-0.694885"/>
     </userdata>
     <hotspots wordwrap="1" width="180" smoothmovement="0" height="20">
       <label background="1" bordercolor="0x000000" wordwrap="1" textalpha="1" textcolor="0x000000" backgroundalpha="1" backgroundcolor="0xffffff" height="20" enabled="1" border="1" width="180" borderalpha="1" borderradius="1"/>

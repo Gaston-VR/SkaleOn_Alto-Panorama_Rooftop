@@ -1,7 +1,7 @@
 // Garden Gnome Software - Skin
 // Pano2VR 7.1.7/20981
 // Filename: feather_box-SkaleOnTEST.ggsk
-// Generated 2026-12-28T11:46:01
+// Generated 2026-12-28T12:37:05
 
 function pano2vrSkin(player,base) {
 	player.addVariable('vis_sounds_splashscreen', 2, false, { ignoreInState: 1  });
@@ -3102,8 +3102,10 @@ navigator.share({ url: shareUrl });
 		el.className="ggskin ggskin_rectangle ";
 		el.ggType='rectangle';
 		hs ='';
-		hs+='background : rgba(80,80,80,0.392157);';
-		hs+='border : 1px solid #ffffff;';
+		hs+=cssPrefix + 'background-clip : padding-box;';
+		hs+='background-clip : padding-box;';
+		hs+='background : rgba(80,80,80,0);';
+		hs+='border : 1px solid rgba(255,255,255,0);';
 		hs+='border-radius : 18px;';
 		hs+='cursor : default;';
 		hs+='height : 50px;';
@@ -3279,10 +3281,10 @@ navigator.share({ url: shareUrl });
 				me._btn_floorplan.ggCurrentLogicStateBackgroundColor = newLogicStateBackgroundColor;
 				me._btn_floorplan.style.transition='right 750ms ease-in-out 0ms, top 750ms ease-in-out 0ms, width 750ms ease-in-out 0ms, height 750ms ease-in-out 0ms, background-color 100ms ease 0ms';
 				if (me._btn_floorplan.ggCurrentLogicStateBackgroundColor == 0) {
-					me._btn_floorplan.style.backgroundColor="rgba(0,0,0,0.470588)";
+					me._btn_floorplan.style.backgroundColor="rgba(0,0,0,0.0784314)";
 				}
 				else {
-					me._btn_floorplan.style.backgroundColor="rgba(80,80,80,0.392157)";
+					me._btn_floorplan.style.backgroundColor="rgba(80,80,80,0)";
 				}
 			}
 		}
@@ -18734,10 +18736,10 @@ me._ht_info_bg.style.transform='';
 					((player.getVariableValue('resp_phone') == false))
 				)
 			) {
-				let pdfInterval_19 = setInterval(() => {
+				let pdfInterval_37 = setInterval(() => {
 					if (skin._ht_pdf_popup_pdf__pdf.contentWindow.PDFViewerApplication && skin._ht_pdf_popup_pdf__pdf.contentWindow.PDFViewerApplication.initialized && skin._ht_pdf_popup_pdf__pdf.contentWindow.PDFViewerApplication.downloadComplete && skin._ht_pdf_popup_pdf__pdf.contentWindow.PDFViewerApplication.pdfViewer._pageViewsReady) {
 						skin._ht_pdf_popup_pdf.ggSetCurrentPage(Number(player._(me.hotspot.target)));
-						clearInterval(pdfInterval_19);
+						clearInterval(pdfInterval_37);
 					}
 				}, 50);
 			}
@@ -18760,10 +18762,10 @@ me._ht_info_bg.style.transform='';
 					((player.getVariableValue('resp_phone') == true))
 				)
 			) {
-				let pdfInterval_20 = setInterval(() => {
+				let pdfInterval_38 = setInterval(() => {
 					if (skin._pdf_popup_phone__pdf.contentWindow.PDFViewerApplication && skin._pdf_popup_phone__pdf.contentWindow.PDFViewerApplication.initialized && skin._pdf_popup_phone__pdf.contentWindow.PDFViewerApplication.downloadComplete && skin._pdf_popup_phone__pdf.contentWindow.PDFViewerApplication.pdfViewer._pageViewsReady) {
 						skin._pdf_popup_phone.ggSetCurrentPage(Number(player._(me.hotspot.target)));
-						clearInterval(pdfInterval_20);
+						clearInterval(pdfInterval_38);
 					}
 				}, 50);
 			}
